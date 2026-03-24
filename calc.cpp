@@ -17,17 +17,11 @@ int main() {
     case 1:   result = a + b;  break; 
 
                
-    case 2:    // code
+    case 2:   result = a - b;  break;
 
-                    break;
+    case 3:   result = a * b;  break;
 
-    case 3:     // code
-
-                    break;
-
-    case 4:     // code
-
-                    break;
+    case 4:   result = (double) a / b;  break;
 
   }
 
